@@ -1,2 +1,2 @@
-# Colibri-VOICE
+# Colibri VOICE
 Приложение для быстрого голосового ввода.
