@@ -1,10 +1,12 @@
+<p align="center"><img src="colibri.png" width="128" alt="Иконка Colibri VOICE"></p>
+
 # 🎙️ Colibri VOICE
 
 Приложение для быстрого голосового ввода.
 
 Windows 10/11 x64 · Версия 1.0.0
 
-[⬇️ Открыть установщик](https://github.com/TRAHADIL/Colibri-VOICE/blob/main/ColibriVoice-Setup-1.0.0.exe)
+[⬇️ Офлайн-установщик для Windows](https://github.com/TRAHADIL/Colibri-VOICE/releases/tag/v1.0.0)
 
 ---
 
@@ -18,7 +20,7 @@ Colibri VOICE работает на базе Faster-Whisper: распознав�
 
 ## Установка
 
-1. Откройте установщик по ссылке выше и нажмите кнопку скачивания на странице файла.
+1. Откройте релиз по ссылке выше и скачайте ColibriVoice-Offline-1.0.0-x64.exe из раздела Assets.
 2. Запустите скачанный файл и следуйте инструкциям установщика.
 
 ## Использование
